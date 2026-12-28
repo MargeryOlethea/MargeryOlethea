@@ -19,7 +19,7 @@ I build software that businesses use every day. I went to film school first, so 
 ### More open source
 
 - **[Cosmoscope](https://github.com/MargeryOlethea/Cosmoscope)** ([live](https://cosmoscope.vercel.app)): look up blocks, validators and proposals on the Cosmos Hub blockchain. React, TypeScript, Vite.
-- **[Wallet Integration](https://github.com/MargeryOlethea/wallet-integration)** ([live](https://wallet-integration-two.vercel.app)): stake, claim rewards and vote on three test blockchains from one screen. Next.js, TypeScript, CosmJS.
+- **[Wallet Integration](https://github.com/MargeryOlethea/wallet-integration)**: stake, claim rewards and vote on three test blockchains from one screen. Next.js, TypeScript, CosmJS.
 - **[RightTrack](https://github.com/MargeryOlethea/RightTrack)**: receipt photos in, budget out. Built in four days. React, Express, PostgreSQL.
 
 ### My year, one stitch a day
