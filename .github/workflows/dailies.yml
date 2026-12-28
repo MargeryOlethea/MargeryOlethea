@@ -23,12 +23,12 @@ jobs:
             query($login: String!) { user(login: $login) { contributionsCollection { contributionCalendar {
               weeks { contributionDays { date contributionCount } } } } } }' > "$RUNNER_TEMP/calendar.json"
           mkdir "$RUNNER_TEMP/output"
-          python3 assets/year.py "$RUNNER_TEMP/calendar.json" "$RUNNER_TEMP/output/dailies.svg"
+          python3 assets/year.py "$RUNNER_TEMP/calendar.json" "$RUNNER_TEMP/output/year.svg"
       - name: Save the picture to the output branch
         # one commit, replaced every night: the branch never grows, and commits off the default branch do not count as contributions
         working-directory: ${{ runner.temp }}/output
         run: |
           git init -q -b output
-          git add dailies.svg
+          git add year.svg
           git -c user.name="Margery Olethea" -c user.email="148076723+MargeryOlethea@users.noreply.github.com" commit -q -m "Redraw the dailies"
           git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" output

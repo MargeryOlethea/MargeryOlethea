@@ -25,5 +25,5 @@ I build software that businesses use every day. I went to film school first, so 
 ### My year, one stitch a day
 
 <p align="center">
-  <a href="https://github.com/MargeryOlethea"><img src="https://raw.githubusercontent.com/MargeryOlethea/MargeryOlethea/output/dailies.svg" alt="A crocheted blanket of my last year on GitHub, one stitch a day, with Margery as a crocheted doll looking over the top. It is redrawn every night." width="100%"></a>
+  <a href="https://github.com/MargeryOlethea"><img src="https://raw.githubusercontent.com/MargeryOlethea/MargeryOlethea/output/year.svg" alt="A crocheted blanket of my last year on GitHub, one stitch a day, with Margery as a crocheted doll looking over the top. It is redrawn every night." width="100%"></a>
 </p>
