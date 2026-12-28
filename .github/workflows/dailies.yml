@@ -22,9 +22,8 @@ jobs:
           gh api graphql -f login="$GITHUB_REPOSITORY_OWNER" -f query='
             query($login: String!) { user(login: $login) { contributionsCollection { contributionCalendar {
               weeks { contributionDays { date contributionCount } } } } } }' > "$RUNNER_TEMP/calendar.json"
-          mkdir "$RUNNER_TEMP/drawn" "$RUNNER_TEMP/output"
-          python3 assets/draw.py "$RUNNER_TEMP/drawn" "$RUNNER_TEMP/calendar.json"
-          cp "$RUNNER_TEMP/drawn/dailies.svg" "$RUNNER_TEMP/output/"
+          mkdir "$RUNNER_TEMP/output"
+          python3 assets/year.py "$RUNNER_TEMP/calendar.json" "$RUNNER_TEMP/output/dailies.svg"
       - name: Save the picture to the output branch
         # one commit, replaced every night: the branch never grows, and commits off the default branch do not count as contributions
         working-directory: ${{ runner.temp }}/output
