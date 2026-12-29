@@ -1,8 +1,8 @@
-<img src="assets/github-banner.webp" alt="A paper collage. Frontend engineer, crossed out: repeat hobby offender. I make things. Mostly with code. Margery as a crocheted doll sits on the edge of a blue sheet of paper." width="100%">
+<a href="https://marolethea.fun"><img src="assets/github-banner.webp" alt="A paper collage. Frontend engineer, crossed out: repeat hobby offender. I make things. Mostly with code. Margery as a crocheted doll sits on the edge of a blue sheet of paper. The address: marolethea.fun." width="100%"></a>
 
 I build software that businesses use every day. I went to film school first, so I still think in scenes: who is the person, what is annoying them, and how do they get their happy ending?
 
-[Website](https://marolethea.fun) · [LinkedIn](https://www.linkedin.com/in/margery-olethea-07597a158/) · [Instagram](https://www.instagram.com/marolethea/) · [Email](mailto:margeryolethea@gmail.com)
+**[marolethea.fun](https://marolethea.fun)** · [LinkedIn](https://www.linkedin.com/in/margery-olethea-07597a158/) · [Instagram](https://www.instagram.com/marolethea/) · [Email](mailto:margeryolethea@gmail.com)
 
 ### Things I've built
 
