@@ -2,7 +2,7 @@
 
 I build software that businesses use every day. I went to film school first, so I still think in scenes: who is the person, what is annoying them, and how do they get their happy ending?
 
-[LinkedIn](https://www.linkedin.com/in/margery-olethea-07597a158/) · [Instagram](https://www.instagram.com/marolethea/) · [Email](mailto:margeryolethea@gmail.com)
+[Website](https://marolethea.fun) · [LinkedIn](https://www.linkedin.com/in/margery-olethea-07597a158/) · [Instagram](https://www.instagram.com/marolethea/) · [Email](mailto:margeryolethea@gmail.com)
 
 ### Things I've built
 
